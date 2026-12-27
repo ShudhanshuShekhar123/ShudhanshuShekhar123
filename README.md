@@ -1,12 +1,12 @@
 <div align="center"><img alt="coding" width="70%" height="400px" src="https://user-images.githubusercontent.com/55389276/140866485-8fb1c876-9a8f-4d6a-98dc-08c4981eaf70.gif"></div>
 
 # <div align="center"><pre> Hi 👋, I'm Shudhanshu Shekhar </pre></div>
-## <div align="center"><pre> Software Developer | React.js • React Native • Node.js • TypeScript </pre></div>
+## <div align="center"><pre> Software Developer </pre></div>
 
 ## 💫 About Me:
-- 💼 **Role:** **Software Developer** building HealthTech mobile apps, web interfaces & wearable SDK integrations
-- 🚀 **Building:** Full-stack web apps, React Native apps, and **Retrieval-Augmented Generation (RAG)** applications
-- 💬 **Ask me about:** **React.js, React Native, TypeScript, Node.js, Express, MongoDB, Tailwind CSS**
+- 💼 **Role:** **Software Developer** experienced across frontend, mobile, and backend systems
+- 🚀 **Building:** Full-stack web apps (**React, Node.js, Express, MongoDB**), React Native apps, and **Retrieval-Augmented Generation (RAG)** applications
+- 💬 **Ask me about:** **React.js, React Native, TypeScript, Node.js, Express.js, MongoDB, Tailwind CSS**
 - 📫 **Reach me:** **shudhanshuraz01@gmail.com**
 - ⏳ **Availability:** **Immediate / Early Joiner**
 
